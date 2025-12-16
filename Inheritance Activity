@@ -1,0 +1,93 @@
+class Person:
+    def greet(self):
+        print("Hello! I am a person.")
+
+class Student(Person):
+    def study(self):
+        print("I am studying.")
+
+print("Single Inheritance:")
+s = Student()
+s.greet()
+s.study()
+
+
+class Athlete:
+    def sport(self):
+        print("I play sports.")
+
+class Artist:
+    def art(self):
+        print("I create art.")
+
+class MultiTalented(Athlete, Artist):
+    def show_talent(self):
+        print("I have multiple talents.")
+
+print("\nMultiple Inheritance:")
+m = MultiTalented()
+m.sport()
+m.art()
+m.show_talent()
+
+
+class LivingBeing:
+    def breathe(self):
+        print("I can breathe.")
+
+class Human(LivingBeing):
+    def think(self):
+        print("I can think.")
+
+class Employee(Human):
+    def work(self):
+        print("I can work.")
+
+print("\nMultilevel Inheritance:")
+e = Employee()
+e.breathe()
+e.think()
+e.work()
+
+class Vehicle:
+    def move(self):
+        print("Vehicle is moving.")
+
+class Car(Vehicle):
+    def drive(self):
+        print("Car is driving.")
+
+class Bike(Vehicle):
+    def ride(self):
+        print("Bike is riding.")
+
+print("\nHierarchical Inheritance:")
+c = Car()
+b = Bike()
+c.move()
+c.drive()
+b.move()
+b.ride()
+
+class Device:
+    def power(self):
+        print("Device is powered on.")
+
+class Phone(Device):
+    def call(self):
+        print("Making a call.")
+
+class Computer(Device):
+    def compute(self):
+        print("Computing data.")
+
+class SmartDevice(Phone, Computer):
+    def smart_use(self):
+        print("Smart device in use.")
+
+print("\nHybrid Inheritance:")
+sd = SmartDevice()
+sd.power()
+sd.call()
+sd.compute()
+sd.smart_use()
